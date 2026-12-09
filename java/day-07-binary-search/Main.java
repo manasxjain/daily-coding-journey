@@ -1,13 +1,6 @@
 // Day 7 - Binary Search in Java Array
-// ============================================
-// YE CODE MANAS NE KHUD LIKHA HAI! (pehla khud likha code)
-// Maine jo changes kiye, notes.md me sab likha hai:
-// 1. Class ka naam H_binary -> Main (repo convention: file Main.java)
-// 2. Method ka naam binarysearch -> binarySearch (Java naming rule: camelCase)
-// 3. number -> numbers (plural naam achha lagta hai array ke liye)
-// 4. Comments jode aur 2 extra demo test jode
-// LOGIC bilkul wahi hai jo Manas ne likha - jo sahi tha!
-// ============================================
+// Sorted array me element aadha-aadha karke dhundna
+// Har step me beech ka element dekho aur aadha array reject kar do!
 
 import java.util.Scanner;
 
@@ -16,8 +9,6 @@ public class Main {
     // ============================================
     // BINARY SEARCH - sorted array me FAST dhundna
     // RULE: array SORTED hona hi chahiye (chhota se bada)
-    // Idea: har step me beech ka element dekho,
-    //       aadha array reject kar do!
     // ============================================
 
     public static int binarySearch(int[] numbers, int key) {
@@ -44,12 +35,12 @@ public class Main {
         // SORTED array (binary search ki sharait!)
         int[] numbers = {2, 4, 6, 8, 10, 12, 14, 16, 18, 20};
 
-        // Manas ka original test - key = 16
+        // Test: key = 16
         int key = 16;
         System.out.println("the index at number : " + binarySearch(numbers, key));
 
-        // Extra demo: milne aur na milne ke cases
-        int[] testKeys = {2, 20, 5};       // pehla, aakhri, aur jo hai hi nahi
+        // Extra check: pehla element, aakhri element aur jo hai hi nahi
+        int[] testKeys = {2, 20, 5};
         for (int k : testKeys) {
             int index = binarySearch(numbers, k);
             if (index != -1) {
@@ -59,7 +50,7 @@ public class Main {
             }
         }
 
-        // User apni key dhundhna chahta hai? Scanner se lo
+        // User se key lekar bhi check
         Scanner sc = new Scanner(System.in);
         System.out.print("Apni key likho (2 se 20 tak even number): ");
         int userKey = sc.nextInt();
