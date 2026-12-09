@@ -1,14 +1,6 @@
 // Day 8 - Reverse an Array (Two-Pointer Technique)
-// ============================================
-// YE CODE BHI MANAS NE KHUD LIKHA HAI! (lagataar dusra din)
-// Maine jo changes kiye:
-// 1. Class ka naam I_reverse -> Main (repo convention + PascalCase rule)
-// 2. number -> numbers (plural)
-// 3. PRINT ko reverse() se NIKALA - reverse sirf reverse kare,
-//    print main me Arrays.toString() se hoga (ek method = ek kaam)
-// 4. Scanner se user input bhi add kiya
-// LOGIC bilkul wahi - two-pointer swap, jo pehli baar me sahi tha!
-// ============================================
+// Dono kono se pointers aage badhate hue values swap karte hai
+// Koi extra array nahi banate - same array me hi reverse hota hai!
 
 import java.util.Scanner;
 import java.util.Arrays;
@@ -37,7 +29,7 @@ public class Main {
             first++;   // left wala aage badho
             last--;    // right wala peeche badho
         }
-        // DHYAN: yahan se print hata diya - method ka ek hi kaam hona chahiye
+        // note: print yahan nahi kiya - ek method = ek kaam, print main() me hota hai
     }
 
     public static void main(String[] args) {
@@ -47,8 +39,8 @@ public class Main {
 
         reverse(numbers);   // ab same array ulti ho gayi hai!
 
-        // Manas ne khud comment me likha tha: void method '+' se
-        // print me nahi jata, isliye Arrays.toString() use karo
+        // void method ka result '+' se print me nahi jod sakte,
+        // isliye Arrays.toString() use karo
         System.out.println("Reverse:          " + Arrays.toString(numbers));
 
         // Bonus: user se bhi le ke karte hai (Day 4 wala input pattern)

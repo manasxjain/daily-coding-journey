@@ -1,8 +1,5 @@
 # Day 7 - Binary Search in Java Array
 
-## Aaj ka special: YE CODE MANAS NE KHUD LIKHA! 🎉
-Pehla code jo guide ke bina khud likha — aur **pehli baar me sahi**!
-
 ## Kya seekha?
 
 ### Binary Search kya hai?
@@ -23,7 +20,7 @@ Unsorted array par binary search **galat jawab** dega — ye bhoolna sabse commo
 5. `numbers[mid] > key` → key LEFT me hai → `end = mid - 1`
 6. `start > end` ho gaya → element nahi hai → `return -1`
 
-### Code (Manas ka likha, polished version)
+### Code
 ```java
 public static int binarySearch(int[] numbers, int key) {
     int start = 0;
@@ -62,7 +59,7 @@ Sirf 2 steps! Linear search me 8 checks lagte.
 | 10 lakh elements me worst | 10,00,000 checks | **sirf 20 checks** |
 | Time complexity | O(n) | **O(log n)** |
 
-### Aaj ke Java naming rules (code review me seekhe)
+### Java naming rules (aaj seekhe)
 - **Class ka naam:** PascalCase — har bada letter, underscore nahi. `H_binary` ❌ → `BinarySearch` ✅
 - **Method/variable ka naam:** camelCase — pehla chhota. `binarysearch` ❌ → `binarySearch` ✅
 - Array variable plural me rakhna achha: `number` ❌ → `numbers` ✅
@@ -74,9 +71,9 @@ Sirf 2 steps! Linear search me 8 checks lagte.
 Interview me bologe to safe version: `mid = start + (end - start) / 2`
 
 ## Galti jo hui / Dhyaan rahe
-- Class ka naam `H_binary` likha tha — Java me class PascalCase me hota hai, underscore nahi
+- Class ka naam `H_binary` jaisa likha tha — Java me class PascalCase me hota hai, underscore nahi
 - Method ka naam `binarysearch` likha tha — camelCase chalta hai: `binarySearch`
-- Ek jagah extra blank lines thi — clean code padhne me aasan lagta hai, achhi habit hai saaf rakhna
+- Extra blank lines chhod deta tha — clean code padhne me aasan lagta hai, achhi habit hai saaf rakhna
 - Yaad rakhna: `mid = (start + end) / 2` — start aur end dono `while` ke andar har baar update hote hai, bahar nikalna hota to galat jawab aata
 
 ## Kaise run karein

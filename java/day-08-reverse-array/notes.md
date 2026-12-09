@@ -1,7 +1,5 @@
 # Day 8 - Reverse an Array (Two-Pointer Technique)
 
-## Aaj bhi code MANAS NE KHUD LIKHA! (lagataar dusra din) 🎉
-
 ## Kya seekha?
 
 ### Two-Pointer Technique
@@ -20,7 +18,7 @@ Array ke **dono kono** (corners) se ek-ek pointer shuru karo:
       mil gaye! HO GAYA KAAM
 ```
 
-### Code (Manas ka likha, polished)
+### Code
 ```java
 public static void reverse(int[] numbers) {
     int first = 0;
@@ -55,11 +53,13 @@ public static void reverse(int[] numbers) {
 - **In-place** — koi extra array nahi banaya, same array me badla
 - **Time: O(n)** (asal me n/2 swaps, par O(n) hi ginte hai), **Space: O(1)** — interview me yahi poochte hai
 
-### Aaj ka SELF-DISCOVERY (sabse valuable!)
-Manas ne khud pakda: **void method ko `+` se print me nahi jod sakte!**
+### Aaj ki discovery
+**void method ko `+` se print me nahi jod sakte!**
+
 ```java
-System.out.println("..." + reverse(number));  // ❌ ERROR - void hai, kuch wapas nahi deta
+System.out.println("..." + reverse(number));  // ERROR - void hai, kuch wapas nahi deta
 ```
+
 2 solution:
 1. Pehle `reverse(number)` call karo, phir array ko `Arrays.toString()` se print karo
 2. Method ko `void` ki jagah `int[]` return wala bana do (par in-place me zaroori nahi)
@@ -84,8 +84,8 @@ Aise code test karna aur padhna dono aasan ho jata hai.
 
 ## Galti jo hui / Dhyaan rahe
 - reverse() ke andar print bhi likh diya tha — chal raha tha, par ek method = ek kaam wala rule better hai
-- void method ko print me jodne ki koshish ki — khud hi pakda aur khud hi solution bhi likha (Arrays.toString)! 🏆
-- Class ka naam `I_reverse` tha — PascalCase rule: `Main` (file ke naam ke hisaab se)
+- void method ko print me jodne ki koshish ki — Arrays.toString() se solve hua
+- Class ka naam `I_reverse` jaisa likha tha — PascalCase rule: `Main` (file ke naam ke hisaab se)
 - Odd length array me middle element apni jagah rehta hai — `first <= last` wali shart isko khud handle kar leti hai, kuch karna nahi padta
 
 ## Kaise run karein
